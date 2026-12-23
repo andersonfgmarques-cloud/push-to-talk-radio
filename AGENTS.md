@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Nextel PTT
+- Use TanStack Start with the generated Lovable Cloud browser client; channel membership and private audio access are enforced by database policies.
+- Keep radio browser APIs in a dedicated hook and client-safe rules in src/lib/radio.ts; this isolates recording lifecycle from presentation.
+- Use manifest-only installability; radio communication requires internet and no app-shell service worker may register in previews.
