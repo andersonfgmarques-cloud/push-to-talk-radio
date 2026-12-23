@@ -33,7 +33,7 @@ function RadioApp() {
   const submitPrivate=async()=>{setSaving(true);const ok=dialog==='create'?await radio.createChannel(privateName,password):pending?await radio.switchChannel(pending,password):false;setSaving(false);if(ok){setDialog(null);setPassword('');}};
   return <div className="app-shell">
     <header className="app-header">
-      <a href="/" className="brand" aria-label="Nextel PTT início"><span className="brand-mark"><Radio size={25}/></span><span>nextel<span className="brand-ptt">PTT</span><small>COMUNICAÇÃO SEM DISTÂNCIA</small></span></a>
+      <a href={import.meta.env.BASE_URL} className="brand" aria-label="Nextel PTT início"><span className="brand-mark"><Radio size={25}/></span><span>nextel<span className="brand-ptt">PTT</span><small>COMUNICAÇÃO SEM DISTÂNCIA</small></span></a>
       <div className="header-right"><span className="system-badge"><i/> SISTEMA OPERACIONAL</span><button className="icon-button help-button" aria-label="Como usar o rádio" onClick={()=>setDialog('info')}><Info size={20}/></button></div>
     </header>
     <main className="workspace">
